@@ -1,0 +1,113 @@
+/* ============ CSS RESET & GLOBALS — DEEP OCEAN THEME ============ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* === Sidebar (dark navy) === */
+  --sidebar-bg: #0F172A;
+  --sidebar-bg-2: #0F172A;
+  --sidebar-item: rgba(56, 189, 248, 0.06);
+  --sidebar-item-hover: rgba(56, 189, 248, 0.10);
+  --sidebar-active: linear-gradient(135deg, #38BDF8 0%, #0EA5E9 100%);
+  --sidebar-text: #F1F5F9;
+  --sidebar-text-muted: #94A3B8;
+  --sidebar-border: rgba(255, 255, 255, 0.06);
+
+  /* === App canvas === */
+  --bg: #F8FAFC;
+  --surface: #FFFFFF;
+  --border: #E2E8F0;
+  --border-strong: #CBD5E1;
+
+  /* === Text === */
+  --text: #0F172A;
+  --text-muted: #475569;
+  --text-placeholder: #94A3B8;
+
+  /* === Accent (Deep Ocean blues) === */
+  --accent: #1E40AF;
+  --accent-dark: #1E3A8A;
+  --accent-soft: #DBEAFE;
+  --accent-bright: #38BDF8;
+
+  /* === Status === */
+  --danger: #EF4444;
+  --success: #10B981;
+  --warning: #F59E0B;
+
+  /* === Radii === */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+
+  /* === Shadows === */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.12);
+
+  /* === Layout === */
+  --sidebar-w: 270px;
+  --header-h: 68px;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 8px;
+  border: 2px solid var(--bg);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

@@ -1,0 +1,208 @@
+.att-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.att-controls .field {
+  min-width: 200px;
+}
+
+.att-controls select,
+.att-controls input[type="date"] {
+  height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  font-size: 13px;
+  color: var(--text);
+  outline: none;
+  transition: all 0.15s ease;
+}
+
+.att-controls select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+.att-controls select:focus,
+.att-controls input[type="date"]:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18);
+}
+
+.att-bulk {
+  margin-left: auto;
+  display: flex;
+  gap: 10px;
+}
+
+.att-summary {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border);
+  background: #fafbfd;
+  flex-wrap: wrap;
+}
+
+.sum-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--text);
+}
+
+.sum-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.sum-present .sum-dot { background: #10b981; }
+.sum-absent .sum-dot { background: #ef4444; }
+.sum-late .sum-dot { background: #f59e0b; }
+.sum-unmarked .sum-dot { background: #9ca3af; }
+
+.sum-label {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+.sum-value {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.sum-total {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--surface);
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  font-weight: 600;
+}
+
+.att-grid {
+  padding: 20px 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.att-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  transition: all 0.15s ease;
+}
+
+.att-card.status-present {
+  border-left: 4px solid #10b981;
+  background: #f0fdf4;
+}
+.att-card.status-absent {
+  border-left: 4px solid #ef4444;
+  background: #fef2f2;
+}
+.att-card.status-late {
+  border-left: 4px solid #f59e0b;
+  background: #fffbeb;
+}
+
+.att-student {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.att-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.att-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.att-roll {
+  font-family: 'SF Mono', 'Monaco', 'Consolas', monospace;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.att-actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.att-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--surface);
+  transition: all 0.12s ease;
+}
+
+.att-btn:hover {
+  transform: translateY(-1px);
+}
+
+.att-btn.att-present.active {
+  background: #10b981;
+  color: #fff;
+  border-color: #10b981;
+}
+.att-btn.att-absent.active {
+  background: #ef4444;
+  color: #fff;
+  border-color: #ef4444;
+}
+.att-btn.att-late.active {
+  background: #f59e0b;
+  color: #fff;
+  border-color: #f59e0b;
+}
+
+@media (max-width: 720px) {
+  .att-controls { flex-direction: column; align-items: stretch; }
+  .att-bulk { margin-left: 0; width: 100%; flex-direction: column; }
+  .att-bulk .btn { width: 100%; justify-content: center; }
+  .sum-total { margin-left: 0; width: 100%; text-align: center; }
+}
